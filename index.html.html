@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroShop - Магазин электроники</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>⚡ ElectroShop</h1>
+                <p class="logo-subtitle">Лучшая электроника</p>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Поиск товаров...">
+            </div>
+            <div class="cart-icon">
+                <a href="cart.html">
+                    🛒 Корзина
+                    <span id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="hero-section">
+            <h2>Лучшие предложения на электронику</h2>
+            <p>Смартфоны, ноутбуки, аудиотехника и телевизоры по выгодным ценам</p>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">🔥 Все товары</button>
+            <button class="filter-btn" data-category="phones">📱 Смартфоны</button>
+            <button class="filter-btn" data-category="laptops">💻 Ноутбуки</button>
+            <button class="filter-btn" data-category="audio">🎧 Аудиотехника</button>
+            <button class="filter-btn" data-category="tv">📺 Телевизоры</button>
+            <button class="filter-btn" data-category="gaming">🎮 Игровые консоли</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Товары будут загружены через JavaScript -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>⚡ ElectroShop</h4>
+                <p>Лучшие цены на электронику</p>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>📞 +7 (999) 123-45-67</p>
+                <p>✉️ info@electroshop.ru</p>
+            </div>
+            <div class="footer-section">
+                <h4>Мы в соцсетях</h4>
+                <p>📱 Instagram | Telegram | VK</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2024 ElectroShop - Все права защищены</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

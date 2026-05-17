@@ -1,0 +1,166 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 15 Pro Max",
+      "category": "phones",
+      "price": 129990,
+      "oldPrice": 149990,
+      "image": "https://avatars.mds.yandex.net/get-mpic/14367910/2a0000019668c4cb40e9a355c2fc9e2bb543/9hq",
+      "description": "6.7-дюймовый дисплей, чип A17 Pro, 256GB",
+      "rating": 5,
+      "badge": "Хит"
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galaxy S24 Ultra",
+      "category": "phones",
+      "price": 119990,
+      "oldPrice": 139990,
+      "image": "https://ir.ozone.ru/s3/multimedia-b/6901260203.jpg",
+      "description": "200MP камера, S Pen, 256GB",
+      "rating": 4.8,
+      "badge": "Новинка"
+    },
+    {
+      "id": 3,
+      "name": "Google Pixel 8 Pro",
+      "category": "phones",
+      "price": 89990,
+      "oldPrice": 99990,
+      "image": "https://img.mvideo.ru/Pdb/400246211b1.jpg",
+      "description": "Лучшая камера, чистый Android",
+      "rating": 4.7
+    },
+    {
+      "id": 4,
+      "name": "MacBook Pro 16\" M3 Max",
+      "category": "laptops",
+      "price": 299990,
+      "oldPrice": 349990,
+      "image": "https://xqnhtudmgmrpumoopadk.supabase.co/storage/v1/object/public/phonezone.by/Macbooks/IMG_20241009_190049_226.png",
+      "description": "48GB RAM, 1TB SSD, 40-ядерный GPU",
+      "rating": 4.9,
+      "badge": "Топ продаж"
+    },
+    {
+      "id": 5,
+      "name": "Dell XPS 15",
+      "category": "laptops",
+      "price": 159990,
+      "oldPrice": 179990,
+      "image": "https://kotofoto.ru/product_img/2996/661779/661779_noutbuk_dell_xps_15_9530_15_6_dk_grey_9530_1637_2m.jpg?v=1721142860",
+      "description": "Intel Core i9, 32GB RAM, RTX 4070",
+      "rating": 4.6
+    },
+    {
+      "id": 6,
+      "name": "ASUS ROG Zephyrus G14",
+      "category": "laptops",
+      "price": 139990,
+      "image": "https://avatars.mds.yandex.net/get-mpic/5219030/img_id2828294214416915276.jpeg/orig",
+      "description": "Игровой ноутбук, Ryzen 9, RTX 4060",
+      "rating": 4.8,
+      "badge": "Для игр"
+    },
+    {
+      "id": 7,
+      "name": "Sony WH-1000XM5",
+      "category": "audio",
+      "price": 34990,
+      "oldPrice": 39990,
+      "image": "https://avatars.mds.yandex.net/get-mpic/16055235/2a000001994d5e4faabaa6c59311cc1e5d82/orig",
+      "description": "Беспроводные наушники с лучшим шумоподавлением",
+      "rating": 4.9,
+      "badge": "Хит"
+    },
+    {
+      "id": 8,
+      "name": "AirPods Pro 2",
+      "category": "audio",
+      "price": 24990,
+      "oldPrice": 29990,
+      "image": "https://ir.ozone.ru/s3/multimedia-1-t/8317615565.jpg",
+      "description": "Активное шумоподавление, чип H2",
+      "rating": 4.8
+    },
+    {
+      "id": 9,
+      "name": "JBL Charge 5",
+      "category": "audio",
+      "price": 12990,
+      "image": "https://ir.ozone.ru/s3/multimedia-0/6599218536.jpg",
+      "description": "Портативная колонка, 20 часов работы",
+      "rating": 4.5
+    },
+    {
+      "id": 10,
+      "name": "LG C3 OLED 65\"",
+      "category": "tv",
+      "price": 199990,
+      "oldPrice": 249990,
+      "image": "https://img.mvideo.ru/Big/10032150bb.jpg",
+      "description": "4K OLED, 120Hz, поддержка Dolby Vision",
+      "rating": 4.9,
+      "badge": "Флагман"
+    },
+    {
+      "id": 11,
+      "name": "Samsung QN90C Neo QLED 75\"",
+      "category": "tv",
+      "price": 249990,
+      "image": "https://at-store.ru/uploadedFiles/eshopimages/big/10032196bb.jpg",
+      "description": "Mini-LED, 4K, Quantum HDR",
+      "rating": 4.7
+    },
+    {
+      "id": 12,
+      "name": "Sony A80L OLED 55\"",
+      "category": "tv",
+      "price": 149990,
+      "oldPrice": 169990,
+      "image": "https://70.img.avito.st/image/1/1.3rySGra4clWks7BQohHz05y7cFMsu_Bd5L5wVyKzel8k.vSHIQ5wImF6IkSo-mkhpVtM_lAxm7iFv_kVv1EbA5Vs",
+      "description": "Cognitive Processor XR, звук Acoustic Surface",
+      "rating": 4.8
+    },
+    {
+      "id": 13,
+      "name": "PlayStation 5",
+      "category": "gaming",
+      "price": 59990,
+      "image": "https://istudio-rostov.ru/upload/dev2fun.imagecompress/webp/iblock/8c6/o3l8545wmk8ti1kqbw87y1n2648soy11.webp",
+      "description": "Игровая консоль нового поколения",
+      "rating": 4.9,
+      "badge": "Хит"
+    },
+    {
+      "id": 14,
+      "name": "Xbox Series X",
+      "category": "gaming",
+      "price": 54990,
+      "image": "https://unit-store.com/upload/iblock/56a/bwaenuo8g17k7o4bpaa36emg4w5jzgud.webp",
+      "description": "12 TFLOPs, 1TB SSD, 4K при 120 FPS",
+      "rating": 4.8
+    },
+    {
+      "id": 15,
+      "name": "Nintendo Switch OLED",
+      "category": "gaming",
+      "price": 34990,
+      "image": "https://avatars.mds.yandex.net/i?id=02bd581aee066417432cd3b6c7a436cb_l-10401675-images-thumbs&n=13",
+      "description": "7-дюймовый OLED экран",
+      "rating": 4.7
+    },
+    {
+      "id": 16,
+      "name": "iPad Pro 12.9\" M2",
+      "category": "laptops",
+      "price": 119990,
+      "oldPrice": 139990,
+      "image": "https://img.05.ru/resize/-GHF-UxjgyTA7Od_fUL4yhsw5yav-YmPKfyd5Fx6P5E/rs:fit:812:1520:0:0/q:80/bG9jYWw6Ly8vdXBsb2FkL2libG9jay8wMDAwMDIwMjMzMi8yLmpwZw",
+      "description": "256GB, Wi-Fi + Cellular",
+      "rating": 4.8,
+      "badge": "Новинка"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - ElectroShop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1><a href="index.html" style="color: white; text-decoration: none;">⚡ ElectroShop</a></h1>
+                <p class="logo-subtitle">Лучшая электроника</p>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Поиск товаров..." style="display: none;">
+            </div>
+            <div class="cart-icon">
+                <a href="cart.html">
+                    🛒 Корзина
+                    <span id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="cart-page">
+            <div class="cart-header">
+                <h2>🛍️ Ваша корзина</h2>
+                <p class="cart-subtitle">Проверьте заказ и оформите покупку</p>
+            </div>
+
+            <div class="cart-layout">
+                <!-- Список товаров -->
+                <div class="cart-items-section">
+                    <div id="cartItems" class="cart-items-list">
+                        <!-- Товары в корзине будут отображаться здесь -->
+                    </div>
+                </div>
+
+                <!-- Боковая панель с итогами -->
+                <div class="cart-sidebar">
+                    <div class="order-summary">
+                        <h3>📊 Итоги заказа</h3>
+                        <div class="summary-row">
+                            <span>Товаров:</span>
+                            <span id="totalItems">0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Сумма:</span>
+                            <span id="totalPrice">0</span> ₽
+                        </div>
+                        <div class="summary-row delivery">
+                            <span>Доставка:</span>
+                            <span>Бесплатно</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Итого к оплате:</span>
+                            <span id="grandTotal">0</span> ₽
+                        </div>
+                        <button id="checkoutBtn" class="checkout-btn">
+                            💳 Оформить заказ
+                        </button>
+                        <a href="index.html" class="continue-shopping">
+                            ← Продолжить покупки
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>⚡ ElectroShop</h4>
+                <p>Лучшие цены на электронику</p>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <p>📞 +7 (999) 123-45-67</p>
+                <p>✉️ info@electroshop.ru</p>
+            </div>
+            <div class="footer-section">
+                <h4>Мы в соцсетях</h4>
+                <p>📱 Instagram | Telegram | VK</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2024 ElectroShop - Все права защищены</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
